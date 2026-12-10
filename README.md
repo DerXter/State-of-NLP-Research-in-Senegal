@@ -79,6 +79,7 @@ For some articles, we were also unable to find open versions highlighted by the 
 - ⭐🌐 11/2020: [Extending Multilingual BERT to Low-Resource Languages](https://aclanthology.org/2020.findings-emnlp.240/)
 - ⭐🌐 12/2022: [Bitext Mining Using Distilled Sentence Representations for Low-Resource Languages](https://aclanthology.org/2022.findings-emnlp.154/)
 - ⭐🌐 07/2025: [Analyzing the Effect of Linguistic Similarity on Cross-Lingual Transfer: Tasks and Experimental Setups Matter](https://aclanthology.org/2025.findings-acl.454/)
+- ⏫🌐 11/2025: [SSA-COMET: Do LLMs Outperform Learned Metrics in Evaluating MT for Under-Resourced African Languages?](https://aclanthology.org/2025.emnlp-main.656/) 🔃
 - ⏫🌐 01/2026: [Can Embedding Similarity Predict Cross-Lingual Transfer? A Systematic Study on African Languages](https://arxiv.org/abs/2601.03168)
 - ⏫ 02/2026: [Cross-lingual Matryoshka Representation Learning across Speech and Text](https://arxiv.org/abs/2602.19991v1)
 - ⏫🌐 03/2026: [Omnilingual SONAR: Cross-Lingual and Cross-Modal Sentence Embeddings Bridging Massively Multilingual Text and Speech](https://ai.meta.com/research/publications/omnilingual-sonar-cross-lingual-and-cross-modal-sentence-embeddings-bridging-massively-multilingual-text-and-speech/)
@@ -143,6 +144,7 @@ For some articles, we were also unable to find open versions highlighted by the 
 - 📰 12/2024: [LAfricaMobile NMT](https://www.thd.tn/lafricamobile-lance-une-intelligence-artificielle-capable-de-traduire-du-francais-vers-le-wolof-le-bambara-et-dioula/)
 - ⏫🌐 02/2025: [SMOL: Professionally translated parallel data for 115 under-represented languages](https://arxiv.org/abs/2502.12301)
 - 📰🌐 11/2025: [Wolof among supported languages in DeepL](https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages)
+- ⭐🌐 11/2025: [SSA-COMET: Do LLMs Outperform Learned Metrics in Evaluating MT for Under-Resourced African Languages?](https://aclanthology.org/2025.emnlp-main.656/) 🔃 
 - 📰 12/2025: [GalsenAI French-Wolof Translator](https://github.com/Galsenaicommunity/Wolof-NMT)
 - 📰 11/2025: [CLAD FirilMa Traducteur](https://cladfirilma.ucad.sn/)
 - ⏫🌐 01/2026: [TranslateGemma Technical Report](https://arxiv.org/abs/2601.09012)
@@ -177,6 +179,7 @@ For some articles, we were also unable to find open versions highlighted by the 
     > Reports that `AfriTeva` and `AfroXLMR` support Wolof but it's not the case, might be a mistake.
 - ⏫🌐 07/2025: [Where Are We? Evaluating LLM Performance on African Languages](https://aclanthology.org/2025.acl-long.1572/)
 - ⏫🌐 09/2025: [MERLIN: Multi-Stage Curriculum Alignment for Multilingual Encoder-LLM Integration in Cross-Lingual Reasoning](https://arxiv.org/abs/2509.08105)
+- ⭐🌐 11/2025: [MMLU-ProX: A Multilingual Benchmark for Advanced Large Language Model Evaluation](https://aclanthology.org/2025.emnlp-main.79/) 🔃
 - ⏫🌐 03/2026: [Tiny AYA: Bridging Scale and Multilingual Depth](https://arxiv.org/abs/2603.11510)
 
 #### Pre-training Corpus
